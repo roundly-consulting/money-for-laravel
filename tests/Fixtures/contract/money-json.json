@@ -1,0 +1,283 @@
+{
+    "serialize": [
+        {
+            "minor": "1050",
+            "currency": "EUR",
+            "json": {
+                "minor": "1050",
+                "decimal": "10.50",
+                "currency": "EUR"
+            },
+            "string": "10.50 EUR"
+        },
+        {
+            "minor": "-50",
+            "currency": "EUR",
+            "json": {
+                "minor": "-50",
+                "decimal": "-0.50",
+                "currency": "EUR"
+            },
+            "string": "-0.50 EUR"
+        },
+        {
+            "minor": "0",
+            "currency": "EUR",
+            "json": {
+                "minor": "0",
+                "decimal": "0.00",
+                "currency": "EUR"
+            },
+            "string": "0.00 EUR"
+        },
+        {
+            "minor": "5",
+            "currency": "EUR",
+            "json": {
+                "minor": "5",
+                "decimal": "0.05",
+                "currency": "EUR"
+            },
+            "string": "0.05 EUR"
+        },
+        {
+            "minor": "-5",
+            "currency": "EUR",
+            "json": {
+                "minor": "-5",
+                "decimal": "-0.05",
+                "currency": "EUR"
+            },
+            "string": "-0.05 EUR"
+        },
+        {
+            "minor": "1234",
+            "currency": "JPY",
+            "json": {
+                "minor": "1234",
+                "decimal": "1234",
+                "currency": "JPY"
+            },
+            "string": "1234 JPY"
+        },
+        {
+            "minor": "-1234",
+            "currency": "BHD",
+            "json": {
+                "minor": "-1234",
+                "decimal": "-1.234",
+                "currency": "BHD"
+            },
+            "string": "-1.234 BHD"
+        },
+        {
+            "minor": "1",
+            "currency": "BHD",
+            "json": {
+                "minor": "1",
+                "decimal": "0.001",
+                "currency": "BHD"
+            },
+            "string": "0.001 BHD"
+        },
+        {
+            "minor": "99999999999999999999999999999999999999",
+            "currency": "USD",
+            "json": {
+                "minor": "99999999999999999999999999999999999999",
+                "decimal": "999999999999999999999999999999999999.99",
+                "currency": "USD"
+            },
+            "string": "999999999999999999999999999999999999.99 USD"
+        },
+        {
+            "minor": "-99999999999999999999999999999999999999999999999999999999999999999",
+            "currency": "EUR",
+            "json": {
+                "minor": "-99999999999999999999999999999999999999999999999999999999999999999",
+                "decimal": "-999999999999999999999999999999999999999999999999999999999999999.99",
+                "currency": "EUR"
+            },
+            "string": "-999999999999999999999999999999999999999999999999999999999999999.99 EUR"
+        },
+        {
+            "minor": "123456789",
+            "currency": "BTC",
+            "json": {
+                "minor": "123456789",
+                "decimal": "1.23456789",
+                "currency": "BTC"
+            },
+            "string": "1.23456789 BTC"
+        },
+        {
+            "minor": "1",
+            "currency": "ETH",
+            "json": {
+                "minor": "1",
+                "decimal": "0.000000000000000001",
+                "currency": "ETH"
+            },
+            "string": "0.000000000000000001 ETH"
+        },
+        {
+            "minor": "1200",
+            "currency": "PTS",
+            "json": {
+                "minor": "1200",
+                "decimal": "1200",
+                "currency": "PTS"
+            },
+            "string": "1200 PTS"
+        }
+    ],
+    "deserialize": [
+        {
+            "payload": {
+                "minor": "1050",
+                "currency": "EUR"
+            },
+            "value": {
+                "minor": "1050",
+                "decimal": "10.50",
+                "currency": "EUR"
+            }
+        },
+        {
+            "payload": {
+                "minor": 1050,
+                "currency": "EUR"
+            },
+            "value": {
+                "minor": "1050",
+                "decimal": "10.50",
+                "currency": "EUR"
+            }
+        },
+        {
+            "payload": {
+                "decimal": "10.50",
+                "currency": "EUR"
+            },
+            "value": {
+                "minor": "1050",
+                "decimal": "10.50",
+                "currency": "EUR"
+            }
+        },
+        {
+            "payload": {
+                "decimal": "10.5",
+                "currency": "eur"
+            },
+            "value": {
+                "minor": "1050",
+                "decimal": "10.50",
+                "currency": "EUR"
+            }
+        },
+        {
+            "payload": {
+                "minor": "1050",
+                "decimal": "10.50",
+                "currency": "EUR"
+            },
+            "value": {
+                "minor": "1050",
+                "decimal": "10.50",
+                "currency": "EUR"
+            }
+        },
+        {
+            "payload": {
+                "minor": "1050",
+                "decimal": "10.51",
+                "currency": "EUR"
+            },
+            "error": "InvalidAmount"
+        },
+        {
+            "payload": {
+                "minor": "10.50",
+                "currency": "EUR"
+            },
+            "error": "InvalidAmount"
+        },
+        {
+            "payload": {
+                "minor": 10.5,
+                "currency": "EUR"
+            },
+            "error": "InvalidAmount"
+        },
+        {
+            "payload": {
+                "decimal": "10.555",
+                "currency": "EUR"
+            },
+            "error": "RoundingNecessary"
+        },
+        {
+            "payload": {
+                "decimal": 10.5,
+                "currency": "EUR"
+            },
+            "error": "InvalidAmount"
+        },
+        {
+            "payload": {
+                "minor": "1050"
+            },
+            "error": "InvalidAmount"
+        },
+        {
+            "payload": {
+                "currency": "EUR"
+            },
+            "error": "InvalidAmount"
+        },
+        {
+            "payload": {
+                "minor": "1050",
+                "currency": "XYZ"
+            },
+            "error": "UnknownCurrency"
+        },
+        {
+            "payload": {
+                "minor": "007",
+                "currency": "EUR"
+            },
+            "value": {
+                "minor": "7",
+                "decimal": "0.07",
+                "currency": "EUR"
+            }
+        },
+        {
+            "payload": {
+                "minor": "-0",
+                "currency": "EUR"
+            },
+            "value": {
+                "minor": "0",
+                "decimal": "0.00",
+                "currency": "EUR"
+            }
+        },
+        {
+            "payload": {
+                "minor": "+5",
+                "currency": "EUR"
+            },
+            "error": "InvalidAmount"
+        },
+        {
+            "payload": {
+                "minor": "100000000000000000000000000000000000000000000000000000000000000000",
+                "currency": "EUR"
+            },
+            "error": "AmountOverflow"
+        }
+    ]
+}

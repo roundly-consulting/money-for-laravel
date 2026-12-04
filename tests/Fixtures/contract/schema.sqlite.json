@@ -1,0 +1,83 @@
+{
+    "tables": {
+        "money_exchange_rates": {
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "integer",
+                    "nullable": false,
+                    "default": null,
+                    "primary": true
+                },
+                {
+                    "name": "base_currency",
+                    "type": "varchar",
+                    "nullable": false,
+                    "default": null,
+                    "primary": false
+                },
+                {
+                    "name": "quote_currency",
+                    "type": "varchar",
+                    "nullable": false,
+                    "default": null,
+                    "primary": false
+                },
+                {
+                    "name": "rate",
+                    "type": "varchar",
+                    "nullable": false,
+                    "default": null,
+                    "primary": false
+                },
+                {
+                    "name": "effective_date",
+                    "type": "date",
+                    "nullable": false,
+                    "default": null,
+                    "primary": false
+                },
+                {
+                    "name": "source",
+                    "type": "varchar",
+                    "nullable": false,
+                    "default": "'manual'",
+                    "primary": false
+                },
+                {
+                    "name": "created_at",
+                    "type": "datetime",
+                    "nullable": true,
+                    "default": null,
+                    "primary": false
+                },
+                {
+                    "name": "updated_at",
+                    "type": "datetime",
+                    "nullable": true,
+                    "default": null,
+                    "primary": false
+                }
+            ],
+            "indexes": [
+                {
+                    "name": "money_rates_pair_date_unique",
+                    "unique": true,
+                    "columns": [
+                        "base_currency",
+                        "quote_currency",
+                        "effective_date"
+                    ]
+                },
+                {
+                    "name": "money_rates_quote_date_index",
+                    "unique": false,
+                    "columns": [
+                        "quote_currency",
+                        "effective_date"
+                    ]
+                }
+            ]
+        }
+    }
+}

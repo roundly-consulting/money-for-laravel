@@ -1,0 +1,3284 @@
+[
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "1 234,50 €",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "1 234,50 €",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "1 234,50 €",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "1,234.50",
+        "value": {
+            "minor": "123450",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "1.234,50",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "(1,234.50)",
+        "value": {
+            "minor": "-123450",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "(1 234,50 €)",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "EUR 10",
+        "value": {
+            "minor": "1000",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "10 EUR",
+        "value": {
+            "minor": "1000",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "eur 10",
+        "value": {
+            "minor": "1000",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "€10.50",
+        "value": {
+            "minor": "1050",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "10,50 €",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "€ 10",
+        "value": {
+            "minor": "1000",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "$5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "5 $",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "US$5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "CA$5",
+        "value": {
+            "minor": "500",
+            "currency": "CAD"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "£3",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "¥100",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "kr 10",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "Kč 100",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "-5",
+        "value": {
+            "minor": "-500",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "5-",
+        "value": {
+            "minor": "-500",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "+5",
+        "value": {
+            "minor": "500",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "−5",
+        "value": {
+            "minor": "-500",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "--5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "-(5)",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "(5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "10.555",
+        "error": "RoundingNecessary"
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "10,555",
+        "value": {
+            "minor": "1055500",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "abc",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "1,23,456.00",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "12,345.50",
+        "value": {
+            "minor": "1234550",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "12'345.50",
+        "value": {
+            "minor": "1234550",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "12 345,5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "1 2 3",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "١٢",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "1.2.3",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "10 USD",
+        "value": {
+            "minor": "1000",
+            "currency": "USD"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "USD 10",
+        "value": {
+            "minor": "1000",
+            "currency": "USD"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "XYZ 10",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "EUR 10 USD",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "PTS 5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "pts 5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "0",
+        "value": {
+            "minor": "0",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "0,00",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": null,
+        "input": "1234567890123456789012.34",
+        "value": {
+            "minor": "123456789012345678901234",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "1 234,50 €",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "1 234,50 €",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "1 234,50 €",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "1,234.50",
+        "value": {
+            "minor": "123450",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "1.234,50",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "(1,234.50)",
+        "value": {
+            "minor": "-123450",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "(1 234,50 €)",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "EUR 10",
+        "value": {
+            "minor": "1000",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "10 EUR",
+        "value": {
+            "minor": "1000",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "eur 10",
+        "value": {
+            "minor": "1000",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "€10.50",
+        "value": {
+            "minor": "1050",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "10,50 €",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "€ 10",
+        "value": {
+            "minor": "1000",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "$5",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "5 $",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "US$5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "CA$5",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "£3",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "¥100",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "kr 10",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "Kč 100",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "-5",
+        "value": {
+            "minor": "-500",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "5-",
+        "value": {
+            "minor": "-500",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "+5",
+        "value": {
+            "minor": "500",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "−5",
+        "value": {
+            "minor": "-500",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "--5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "-(5)",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "(5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "10.555",
+        "error": "RoundingNecessary"
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "10,555",
+        "value": {
+            "minor": "1055500",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "abc",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "1,23,456.00",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "12,345.50",
+        "value": {
+            "minor": "1234550",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "12'345.50",
+        "value": {
+            "minor": "1234550",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "12 345,5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "1 2 3",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "١٢",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "1.2.3",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "10 USD",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "USD 10",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "XYZ 10",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "EUR 10 USD",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "PTS 5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "pts 5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "0",
+        "value": {
+            "minor": "0",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "0,00",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "EUR",
+        "input": "1234567890123456789012.34",
+        "value": {
+            "minor": "123456789012345678901234",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "1 234,50 €",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "1 234,50 €",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "1 234,50 €",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "1,234.50",
+        "value": {
+            "minor": "123450",
+            "currency": "USD"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "1.234,50",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "(1,234.50)",
+        "value": {
+            "minor": "-123450",
+            "currency": "USD"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "(1 234,50 €)",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "EUR 10",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "10 EUR",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "eur 10",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "€10.50",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "10,50 €",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "€ 10",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "$5",
+        "value": {
+            "minor": "500",
+            "currency": "USD"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "5 $",
+        "value": {
+            "minor": "500",
+            "currency": "USD"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "US$5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "CA$5",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "£3",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "¥100",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "kr 10",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "Kč 100",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "-5",
+        "value": {
+            "minor": "-500",
+            "currency": "USD"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "5-",
+        "value": {
+            "minor": "-500",
+            "currency": "USD"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "+5",
+        "value": {
+            "minor": "500",
+            "currency": "USD"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "−5",
+        "value": {
+            "minor": "-500",
+            "currency": "USD"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "--5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "-(5)",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "(5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "10.555",
+        "error": "RoundingNecessary"
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "10,555",
+        "value": {
+            "minor": "1055500",
+            "currency": "USD"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "abc",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "1,23,456.00",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "12,345.50",
+        "value": {
+            "minor": "1234550",
+            "currency": "USD"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "12'345.50",
+        "value": {
+            "minor": "1234550",
+            "currency": "USD"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "12 345,5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "1 2 3",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "١٢",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "1.2.3",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "10 USD",
+        "value": {
+            "minor": "1000",
+            "currency": "USD"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "USD 10",
+        "value": {
+            "minor": "1000",
+            "currency": "USD"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "XYZ 10",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "EUR 10 USD",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "PTS 5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "pts 5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "0",
+        "value": {
+            "minor": "0",
+            "currency": "USD"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "0,00",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "USD",
+        "input": "1234567890123456789012.34",
+        "value": {
+            "minor": "123456789012345678901234",
+            "currency": "USD"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "1 234,50 €",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "1 234,50 €",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "1 234,50 €",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "1,234.50",
+        "value": {
+            "minor": "123450",
+            "currency": "CAD"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "1.234,50",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "(1,234.50)",
+        "value": {
+            "minor": "-123450",
+            "currency": "CAD"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "(1 234,50 €)",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "EUR 10",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "10 EUR",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "eur 10",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "€10.50",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "10,50 €",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "€ 10",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "$5",
+        "value": {
+            "minor": "500",
+            "currency": "CAD"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "5 $",
+        "value": {
+            "minor": "500",
+            "currency": "CAD"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "US$5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "CA$5",
+        "value": {
+            "minor": "500",
+            "currency": "CAD"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "£3",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "¥100",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "kr 10",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "Kč 100",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "-5",
+        "value": {
+            "minor": "-500",
+            "currency": "CAD"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "5-",
+        "value": {
+            "minor": "-500",
+            "currency": "CAD"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "+5",
+        "value": {
+            "minor": "500",
+            "currency": "CAD"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "−5",
+        "value": {
+            "minor": "-500",
+            "currency": "CAD"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "--5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "-(5)",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "(5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "10.555",
+        "error": "RoundingNecessary"
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "10,555",
+        "value": {
+            "minor": "1055500",
+            "currency": "CAD"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "abc",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "1,23,456.00",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "12,345.50",
+        "value": {
+            "minor": "1234550",
+            "currency": "CAD"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "12'345.50",
+        "value": {
+            "minor": "1234550",
+            "currency": "CAD"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "12 345,5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "1 2 3",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "١٢",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "1.2.3",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "10 USD",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "USD 10",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "XYZ 10",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "EUR 10 USD",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "PTS 5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "pts 5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "0",
+        "value": {
+            "minor": "0",
+            "currency": "CAD"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "0,00",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "CAD",
+        "input": "1234567890123456789012.34",
+        "value": {
+            "minor": "123456789012345678901234",
+            "currency": "CAD"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "1 234,50 €",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "1 234,50 €",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "1 234,50 €",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "1,234.50",
+        "error": "RoundingNecessary"
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "1.234,50",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "(1,234.50)",
+        "error": "RoundingNecessary"
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "(1 234,50 €)",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "EUR 10",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "10 EUR",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "eur 10",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "€10.50",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "10,50 €",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "€ 10",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "$5",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "5 $",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "US$5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "CA$5",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "£3",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "¥100",
+        "value": {
+            "minor": "100",
+            "currency": "JPY"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "kr 10",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "Kč 100",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "-5",
+        "value": {
+            "minor": "-5",
+            "currency": "JPY"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "5-",
+        "value": {
+            "minor": "-5",
+            "currency": "JPY"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "+5",
+        "value": {
+            "minor": "5",
+            "currency": "JPY"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "−5",
+        "value": {
+            "minor": "-5",
+            "currency": "JPY"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "--5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "-(5)",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "(5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "10.555",
+        "error": "RoundingNecessary"
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "10,555",
+        "value": {
+            "minor": "10555",
+            "currency": "JPY"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "abc",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "1,23,456.00",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "12,345.50",
+        "error": "RoundingNecessary"
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "12'345.50",
+        "error": "RoundingNecessary"
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "12 345,5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "1 2 3",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "١٢",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "1.2.3",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "10 USD",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "USD 10",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "XYZ 10",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "EUR 10 USD",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "PTS 5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "pts 5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "0",
+        "value": {
+            "minor": "0",
+            "currency": "JPY"
+        }
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "0,00",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "en",
+        "currency": "JPY",
+        "input": "1234567890123456789012.34",
+        "error": "RoundingNecessary"
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "1 234,50 €",
+        "value": {
+            "minor": "123450",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "1 234,50 €",
+        "value": {
+            "minor": "123450",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "1 234,50 €",
+        "value": {
+            "minor": "123450",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "1,234.50",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "1.234,50",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "(1,234.50)",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "(1 234,50 €)",
+        "value": {
+            "minor": "-123450",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "EUR 10",
+        "value": {
+            "minor": "1000",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "10 EUR",
+        "value": {
+            "minor": "1000",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "eur 10",
+        "value": {
+            "minor": "1000",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "€10.50",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "10,50 €",
+        "value": {
+            "minor": "1050",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "€ 10",
+        "value": {
+            "minor": "1000",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "$5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "5 $",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "US$5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "CA$5",
+        "value": {
+            "minor": "500",
+            "currency": "CAD"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "£3",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "¥100",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "kr 10",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "Kč 100",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "-5",
+        "value": {
+            "minor": "-500",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "5-",
+        "value": {
+            "minor": "-500",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "+5",
+        "value": {
+            "minor": "500",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "−5",
+        "value": {
+            "minor": "-500",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "--5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "-(5)",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "(5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "10.555",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "10,555",
+        "error": "RoundingNecessary"
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "abc",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "1,23,456.00",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "12,345.50",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "12'345.50",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "12 345,5",
+        "value": {
+            "minor": "1234550",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "1 2 3",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "١٢",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "1.2.3",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "10 USD",
+        "value": {
+            "minor": "1000",
+            "currency": "USD"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "USD 10",
+        "value": {
+            "minor": "1000",
+            "currency": "USD"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "XYZ 10",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "EUR 10 USD",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "PTS 5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "pts 5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "0",
+        "value": {
+            "minor": "0",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "0,00",
+        "value": {
+            "minor": "0",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": null,
+        "input": "1234567890123456789012.34",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "1 234,50 €",
+        "value": {
+            "minor": "123450",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "1 234,50 €",
+        "value": {
+            "minor": "123450",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "1 234,50 €",
+        "value": {
+            "minor": "123450",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "1,234.50",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "1.234,50",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "(1,234.50)",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "(1 234,50 €)",
+        "value": {
+            "minor": "-123450",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "EUR 10",
+        "value": {
+            "minor": "1000",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "10 EUR",
+        "value": {
+            "minor": "1000",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "eur 10",
+        "value": {
+            "minor": "1000",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "€10.50",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "10,50 €",
+        "value": {
+            "minor": "1050",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "€ 10",
+        "value": {
+            "minor": "1000",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "$5",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "5 $",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "US$5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "CA$5",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "£3",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "¥100",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "kr 10",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "Kč 100",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "-5",
+        "value": {
+            "minor": "-500",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "5-",
+        "value": {
+            "minor": "-500",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "+5",
+        "value": {
+            "minor": "500",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "−5",
+        "value": {
+            "minor": "-500",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "--5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "-(5)",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "(5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "10.555",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "10,555",
+        "error": "RoundingNecessary"
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "abc",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "1,23,456.00",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "12,345.50",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "12'345.50",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "12 345,5",
+        "value": {
+            "minor": "1234550",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "1 2 3",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "١٢",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "1.2.3",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "10 USD",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "USD 10",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "XYZ 10",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "EUR 10 USD",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "PTS 5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "pts 5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "0",
+        "value": {
+            "minor": "0",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "0,00",
+        "value": {
+            "minor": "0",
+            "currency": "EUR"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "EUR",
+        "input": "1234567890123456789012.34",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "1 234,50 €",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "1 234,50 €",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "1 234,50 €",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "1,234.50",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "1.234,50",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "(1,234.50)",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "(1 234,50 €)",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "EUR 10",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "10 EUR",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "eur 10",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "€10.50",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "10,50 €",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "€ 10",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "$5",
+        "value": {
+            "minor": "500",
+            "currency": "USD"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "5 $",
+        "value": {
+            "minor": "500",
+            "currency": "USD"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "US$5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "CA$5",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "£3",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "¥100",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "kr 10",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "Kč 100",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "-5",
+        "value": {
+            "minor": "-500",
+            "currency": "USD"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "5-",
+        "value": {
+            "minor": "-500",
+            "currency": "USD"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "+5",
+        "value": {
+            "minor": "500",
+            "currency": "USD"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "−5",
+        "value": {
+            "minor": "-500",
+            "currency": "USD"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "--5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "-(5)",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "(5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "10.555",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "10,555",
+        "error": "RoundingNecessary"
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "abc",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "1,23,456.00",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "12,345.50",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "12'345.50",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "12 345,5",
+        "value": {
+            "minor": "1234550",
+            "currency": "USD"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "1 2 3",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "١٢",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "1.2.3",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "10 USD",
+        "value": {
+            "minor": "1000",
+            "currency": "USD"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "USD 10",
+        "value": {
+            "minor": "1000",
+            "currency": "USD"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "XYZ 10",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "EUR 10 USD",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "PTS 5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "pts 5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "0",
+        "value": {
+            "minor": "0",
+            "currency": "USD"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "0,00",
+        "value": {
+            "minor": "0",
+            "currency": "USD"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "USD",
+        "input": "1234567890123456789012.34",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "1 234,50 €",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "1 234,50 €",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "1 234,50 €",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "1,234.50",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "1.234,50",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "(1,234.50)",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "(1 234,50 €)",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "EUR 10",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "10 EUR",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "eur 10",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "€10.50",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "10,50 €",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "€ 10",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "$5",
+        "value": {
+            "minor": "500",
+            "currency": "CAD"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "5 $",
+        "value": {
+            "minor": "500",
+            "currency": "CAD"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "US$5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "CA$5",
+        "value": {
+            "minor": "500",
+            "currency": "CAD"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "£3",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "¥100",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "kr 10",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "Kč 100",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "-5",
+        "value": {
+            "minor": "-500",
+            "currency": "CAD"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "5-",
+        "value": {
+            "minor": "-500",
+            "currency": "CAD"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "+5",
+        "value": {
+            "minor": "500",
+            "currency": "CAD"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "−5",
+        "value": {
+            "minor": "-500",
+            "currency": "CAD"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "--5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "-(5)",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "(5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "10.555",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "10,555",
+        "error": "RoundingNecessary"
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "abc",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "1,23,456.00",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "12,345.50",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "12'345.50",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "12 345,5",
+        "value": {
+            "minor": "1234550",
+            "currency": "CAD"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "1 2 3",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "١٢",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "1.2.3",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "10 USD",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "USD 10",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "XYZ 10",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "EUR 10 USD",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "PTS 5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "pts 5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "0",
+        "value": {
+            "minor": "0",
+            "currency": "CAD"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "0,00",
+        "value": {
+            "minor": "0",
+            "currency": "CAD"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "CAD",
+        "input": "1234567890123456789012.34",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "1 234,50 €",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "1 234,50 €",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "1 234,50 €",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "1,234.50",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "1.234,50",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "(1,234.50)",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "(1 234,50 €)",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "EUR 10",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "10 EUR",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "eur 10",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "€10.50",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "10,50 €",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "€ 10",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "$5",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "5 $",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "US$5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "CA$5",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "£3",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "¥100",
+        "value": {
+            "minor": "100",
+            "currency": "JPY"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "kr 10",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "Kč 100",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "-5",
+        "value": {
+            "minor": "-5",
+            "currency": "JPY"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "5-",
+        "value": {
+            "minor": "-5",
+            "currency": "JPY"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "+5",
+        "value": {
+            "minor": "5",
+            "currency": "JPY"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "−5",
+        "value": {
+            "minor": "-5",
+            "currency": "JPY"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "--5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "-(5)",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "(5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "10.555",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "10,555",
+        "error": "RoundingNecessary"
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "abc",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "1,23,456.00",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "12,345.50",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "12'345.50",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "12 345,5",
+        "error": "RoundingNecessary"
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "1 2 3",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "١٢",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "1.2.3",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "10 USD",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "USD 10",
+        "error": "CurrencyMismatch"
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "XYZ 10",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "EUR 10 USD",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "PTS 5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "pts 5",
+        "error": "InvalidAmount"
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "0",
+        "value": {
+            "minor": "0",
+            "currency": "JPY"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "0,00",
+        "value": {
+            "minor": "0",
+            "currency": "JPY"
+        }
+    },
+    {
+        "locale": "sk",
+        "currency": "JPY",
+        "input": "1234567890123456789012.34",
+        "error": "InvalidAmount"
+    }
+]

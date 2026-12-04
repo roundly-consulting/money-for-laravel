@@ -1,0 +1,1157 @@
+[
+    {
+        "code": "AED",
+        "numeric": 784,
+        "exponent": 2,
+        "name": "UAE Dirham",
+        "symbol": null
+    },
+    {
+        "code": "AFN",
+        "numeric": 971,
+        "exponent": 2,
+        "name": "Afghani",
+        "symbol": null
+    },
+    {
+        "code": "ALL",
+        "numeric": 8,
+        "exponent": 2,
+        "name": "Lek",
+        "symbol": null
+    },
+    {
+        "code": "AMD",
+        "numeric": 51,
+        "exponent": 2,
+        "name": "Armenian Dram",
+        "symbol": null
+    },
+    {
+        "code": "AOA",
+        "numeric": 973,
+        "exponent": 2,
+        "name": "Kwanza",
+        "symbol": null
+    },
+    {
+        "code": "ARS",
+        "numeric": 32,
+        "exponent": 2,
+        "name": "Argentine Peso",
+        "symbol": null
+    },
+    {
+        "code": "AUD",
+        "numeric": 36,
+        "exponent": 2,
+        "name": "Australian Dollar",
+        "symbol": "A$"
+    },
+    {
+        "code": "AWG",
+        "numeric": 533,
+        "exponent": 2,
+        "name": "Aruban Florin",
+        "symbol": null
+    },
+    {
+        "code": "AZN",
+        "numeric": 944,
+        "exponent": 2,
+        "name": "Azerbaijan Manat",
+        "symbol": null
+    },
+    {
+        "code": "BAM",
+        "numeric": 977,
+        "exponent": 2,
+        "name": "Convertible Mark",
+        "symbol": null
+    },
+    {
+        "code": "BBD",
+        "numeric": 52,
+        "exponent": 2,
+        "name": "Barbados Dollar",
+        "symbol": null
+    },
+    {
+        "code": "BDT",
+        "numeric": 50,
+        "exponent": 2,
+        "name": "Taka",
+        "symbol": null
+    },
+    {
+        "code": "BHD",
+        "numeric": 48,
+        "exponent": 3,
+        "name": "Bahraini Dinar",
+        "symbol": null
+    },
+    {
+        "code": "BIF",
+        "numeric": 108,
+        "exponent": 0,
+        "name": "Burundi Franc",
+        "symbol": null
+    },
+    {
+        "code": "BMD",
+        "numeric": 60,
+        "exponent": 2,
+        "name": "Bermudian Dollar",
+        "symbol": null
+    },
+    {
+        "code": "BND",
+        "numeric": 96,
+        "exponent": 2,
+        "name": "Brunei Dollar",
+        "symbol": null
+    },
+    {
+        "code": "BOB",
+        "numeric": 68,
+        "exponent": 2,
+        "name": "Boliviano",
+        "symbol": null
+    },
+    {
+        "code": "BOV",
+        "numeric": 984,
+        "exponent": 2,
+        "name": "Mvdol",
+        "symbol": null
+    },
+    {
+        "code": "BRL",
+        "numeric": 986,
+        "exponent": 2,
+        "name": "Brazilian Real",
+        "symbol": "R$"
+    },
+    {
+        "code": "BSD",
+        "numeric": 44,
+        "exponent": 2,
+        "name": "Bahamian Dollar",
+        "symbol": null
+    },
+    {
+        "code": "BTN",
+        "numeric": 64,
+        "exponent": 2,
+        "name": "Ngultrum",
+        "symbol": null
+    },
+    {
+        "code": "BWP",
+        "numeric": 72,
+        "exponent": 2,
+        "name": "Pula",
+        "symbol": null
+    },
+    {
+        "code": "BYN",
+        "numeric": 933,
+        "exponent": 2,
+        "name": "Belarusian Ruble",
+        "symbol": null
+    },
+    {
+        "code": "BZD",
+        "numeric": 84,
+        "exponent": 2,
+        "name": "Belize Dollar",
+        "symbol": null
+    },
+    {
+        "code": "CAD",
+        "numeric": 124,
+        "exponent": 2,
+        "name": "Canadian Dollar",
+        "symbol": "CA$"
+    },
+    {
+        "code": "CDF",
+        "numeric": 976,
+        "exponent": 2,
+        "name": "Congolese Franc",
+        "symbol": null
+    },
+    {
+        "code": "CHE",
+        "numeric": 947,
+        "exponent": 2,
+        "name": "WIR Euro",
+        "symbol": null
+    },
+    {
+        "code": "CHF",
+        "numeric": 756,
+        "exponent": 2,
+        "name": "Swiss Franc",
+        "symbol": null
+    },
+    {
+        "code": "CHW",
+        "numeric": 948,
+        "exponent": 2,
+        "name": "WIR Franc",
+        "symbol": null
+    },
+    {
+        "code": "CLF",
+        "numeric": 990,
+        "exponent": 4,
+        "name": "Unidad de Fomento",
+        "symbol": null
+    },
+    {
+        "code": "CLP",
+        "numeric": 152,
+        "exponent": 0,
+        "name": "Chilean Peso",
+        "symbol": null
+    },
+    {
+        "code": "CNY",
+        "numeric": 156,
+        "exponent": 2,
+        "name": "Yuan Renminbi",
+        "symbol": "CN¥"
+    },
+    {
+        "code": "COP",
+        "numeric": 170,
+        "exponent": 2,
+        "name": "Colombian Peso",
+        "symbol": null
+    },
+    {
+        "code": "COU",
+        "numeric": 970,
+        "exponent": 2,
+        "name": "Unidad de Valor Real",
+        "symbol": null
+    },
+    {
+        "code": "CRC",
+        "numeric": 188,
+        "exponent": 2,
+        "name": "Costa Rican Colon",
+        "symbol": null
+    },
+    {
+        "code": "CUP",
+        "numeric": 192,
+        "exponent": 2,
+        "name": "Cuban Peso",
+        "symbol": null
+    },
+    {
+        "code": "CVE",
+        "numeric": 132,
+        "exponent": 2,
+        "name": "Cabo Verde Escudo",
+        "symbol": null
+    },
+    {
+        "code": "CZK",
+        "numeric": 203,
+        "exponent": 2,
+        "name": "Czech Koruna",
+        "symbol": null
+    },
+    {
+        "code": "DJF",
+        "numeric": 262,
+        "exponent": 0,
+        "name": "Djibouti Franc",
+        "symbol": null
+    },
+    {
+        "code": "DKK",
+        "numeric": 208,
+        "exponent": 2,
+        "name": "Danish Krone",
+        "symbol": null
+    },
+    {
+        "code": "DOP",
+        "numeric": 214,
+        "exponent": 2,
+        "name": "Dominican Peso",
+        "symbol": null
+    },
+    {
+        "code": "DZD",
+        "numeric": 12,
+        "exponent": 2,
+        "name": "Algerian Dinar",
+        "symbol": null
+    },
+    {
+        "code": "EGP",
+        "numeric": 818,
+        "exponent": 2,
+        "name": "Egyptian Pound",
+        "symbol": null
+    },
+    {
+        "code": "ERN",
+        "numeric": 232,
+        "exponent": 2,
+        "name": "Nakfa",
+        "symbol": null
+    },
+    {
+        "code": "ETB",
+        "numeric": 230,
+        "exponent": 2,
+        "name": "Ethiopian Birr",
+        "symbol": null
+    },
+    {
+        "code": "EUR",
+        "numeric": 978,
+        "exponent": 2,
+        "name": "Euro",
+        "symbol": "€"
+    },
+    {
+        "code": "FJD",
+        "numeric": 242,
+        "exponent": 2,
+        "name": "Fiji Dollar",
+        "symbol": null
+    },
+    {
+        "code": "FKP",
+        "numeric": 238,
+        "exponent": 2,
+        "name": "Falkland Islands Pound",
+        "symbol": null
+    },
+    {
+        "code": "GBP",
+        "numeric": 826,
+        "exponent": 2,
+        "name": "Pound Sterling",
+        "symbol": "£"
+    },
+    {
+        "code": "GEL",
+        "numeric": 981,
+        "exponent": 2,
+        "name": "Lari",
+        "symbol": null
+    },
+    {
+        "code": "GHS",
+        "numeric": 936,
+        "exponent": 2,
+        "name": "Ghana Cedi",
+        "symbol": null
+    },
+    {
+        "code": "GIP",
+        "numeric": 292,
+        "exponent": 2,
+        "name": "Gibraltar Pound",
+        "symbol": null
+    },
+    {
+        "code": "GMD",
+        "numeric": 270,
+        "exponent": 2,
+        "name": "Dalasi",
+        "symbol": null
+    },
+    {
+        "code": "GNF",
+        "numeric": 324,
+        "exponent": 0,
+        "name": "Guinean Franc",
+        "symbol": null
+    },
+    {
+        "code": "GTQ",
+        "numeric": 320,
+        "exponent": 2,
+        "name": "Quetzal",
+        "symbol": null
+    },
+    {
+        "code": "GYD",
+        "numeric": 328,
+        "exponent": 2,
+        "name": "Guyana Dollar",
+        "symbol": null
+    },
+    {
+        "code": "HKD",
+        "numeric": 344,
+        "exponent": 2,
+        "name": "Hong Kong Dollar",
+        "symbol": "HK$"
+    },
+    {
+        "code": "HNL",
+        "numeric": 340,
+        "exponent": 2,
+        "name": "Lempira",
+        "symbol": null
+    },
+    {
+        "code": "HTG",
+        "numeric": 332,
+        "exponent": 2,
+        "name": "Gourde",
+        "symbol": null
+    },
+    {
+        "code": "HUF",
+        "numeric": 348,
+        "exponent": 2,
+        "name": "Forint",
+        "symbol": null
+    },
+    {
+        "code": "IDR",
+        "numeric": 360,
+        "exponent": 2,
+        "name": "Rupiah",
+        "symbol": null
+    },
+    {
+        "code": "ILS",
+        "numeric": 376,
+        "exponent": 2,
+        "name": "New Israeli Sheqel",
+        "symbol": "₪"
+    },
+    {
+        "code": "INR",
+        "numeric": 356,
+        "exponent": 2,
+        "name": "Indian Rupee",
+        "symbol": "₹"
+    },
+    {
+        "code": "IQD",
+        "numeric": 368,
+        "exponent": 3,
+        "name": "Iraqi Dinar",
+        "symbol": null
+    },
+    {
+        "code": "IRR",
+        "numeric": 364,
+        "exponent": 2,
+        "name": "Iranian Rial",
+        "symbol": null
+    },
+    {
+        "code": "ISK",
+        "numeric": 352,
+        "exponent": 0,
+        "name": "Iceland Krona",
+        "symbol": null
+    },
+    {
+        "code": "JMD",
+        "numeric": 388,
+        "exponent": 2,
+        "name": "Jamaican Dollar",
+        "symbol": null
+    },
+    {
+        "code": "JOD",
+        "numeric": 400,
+        "exponent": 3,
+        "name": "Jordanian Dinar",
+        "symbol": null
+    },
+    {
+        "code": "JPY",
+        "numeric": 392,
+        "exponent": 0,
+        "name": "Yen",
+        "symbol": "¥"
+    },
+    {
+        "code": "KES",
+        "numeric": 404,
+        "exponent": 2,
+        "name": "Kenyan Shilling",
+        "symbol": null
+    },
+    {
+        "code": "KGS",
+        "numeric": 417,
+        "exponent": 2,
+        "name": "Som",
+        "symbol": null
+    },
+    {
+        "code": "KHR",
+        "numeric": 116,
+        "exponent": 2,
+        "name": "Riel",
+        "symbol": null
+    },
+    {
+        "code": "KMF",
+        "numeric": 174,
+        "exponent": 0,
+        "name": "Comorian Franc",
+        "symbol": null
+    },
+    {
+        "code": "KPW",
+        "numeric": 408,
+        "exponent": 2,
+        "name": "North Korean Won",
+        "symbol": null
+    },
+    {
+        "code": "KRW",
+        "numeric": 410,
+        "exponent": 0,
+        "name": "Won",
+        "symbol": "₩"
+    },
+    {
+        "code": "KWD",
+        "numeric": 414,
+        "exponent": 3,
+        "name": "Kuwaiti Dinar",
+        "symbol": null
+    },
+    {
+        "code": "KYD",
+        "numeric": 136,
+        "exponent": 2,
+        "name": "Cayman Islands Dollar",
+        "symbol": null
+    },
+    {
+        "code": "KZT",
+        "numeric": 398,
+        "exponent": 2,
+        "name": "Tenge",
+        "symbol": null
+    },
+    {
+        "code": "LAK",
+        "numeric": 418,
+        "exponent": 2,
+        "name": "Lao Kip",
+        "symbol": null
+    },
+    {
+        "code": "LBP",
+        "numeric": 422,
+        "exponent": 2,
+        "name": "Lebanese Pound",
+        "symbol": null
+    },
+    {
+        "code": "LKR",
+        "numeric": 144,
+        "exponent": 2,
+        "name": "Sri Lanka Rupee",
+        "symbol": null
+    },
+    {
+        "code": "LRD",
+        "numeric": 430,
+        "exponent": 2,
+        "name": "Liberian Dollar",
+        "symbol": null
+    },
+    {
+        "code": "LSL",
+        "numeric": 426,
+        "exponent": 2,
+        "name": "Loti",
+        "symbol": null
+    },
+    {
+        "code": "LYD",
+        "numeric": 434,
+        "exponent": 3,
+        "name": "Libyan Dinar",
+        "symbol": null
+    },
+    {
+        "code": "MAD",
+        "numeric": 504,
+        "exponent": 2,
+        "name": "Moroccan Dirham",
+        "symbol": null
+    },
+    {
+        "code": "MDL",
+        "numeric": 498,
+        "exponent": 2,
+        "name": "Moldovan Leu",
+        "symbol": null
+    },
+    {
+        "code": "MGA",
+        "numeric": 969,
+        "exponent": 2,
+        "name": "Malagasy Ariary",
+        "symbol": null
+    },
+    {
+        "code": "MKD",
+        "numeric": 807,
+        "exponent": 2,
+        "name": "Denar",
+        "symbol": null
+    },
+    {
+        "code": "MMK",
+        "numeric": 104,
+        "exponent": 2,
+        "name": "Kyat",
+        "symbol": null
+    },
+    {
+        "code": "MNT",
+        "numeric": 496,
+        "exponent": 2,
+        "name": "Tugrik",
+        "symbol": null
+    },
+    {
+        "code": "MOP",
+        "numeric": 446,
+        "exponent": 2,
+        "name": "Pataca",
+        "symbol": null
+    },
+    {
+        "code": "MRU",
+        "numeric": 929,
+        "exponent": 2,
+        "name": "Ouguiya",
+        "symbol": null
+    },
+    {
+        "code": "MUR",
+        "numeric": 480,
+        "exponent": 2,
+        "name": "Mauritius Rupee",
+        "symbol": null
+    },
+    {
+        "code": "MVR",
+        "numeric": 462,
+        "exponent": 2,
+        "name": "Rufiyaa",
+        "symbol": null
+    },
+    {
+        "code": "MWK",
+        "numeric": 454,
+        "exponent": 2,
+        "name": "Malawi Kwacha",
+        "symbol": null
+    },
+    {
+        "code": "MXN",
+        "numeric": 484,
+        "exponent": 2,
+        "name": "Mexican Peso",
+        "symbol": "MX$"
+    },
+    {
+        "code": "MXV",
+        "numeric": 979,
+        "exponent": 2,
+        "name": "Mexican Unidad de Inversion (UDI)",
+        "symbol": null
+    },
+    {
+        "code": "MYR",
+        "numeric": 458,
+        "exponent": 2,
+        "name": "Malaysian Ringgit",
+        "symbol": null
+    },
+    {
+        "code": "MZN",
+        "numeric": 943,
+        "exponent": 2,
+        "name": "Mozambique Metical",
+        "symbol": null
+    },
+    {
+        "code": "NAD",
+        "numeric": 516,
+        "exponent": 2,
+        "name": "Namibia Dollar",
+        "symbol": null
+    },
+    {
+        "code": "NGN",
+        "numeric": 566,
+        "exponent": 2,
+        "name": "Naira",
+        "symbol": null
+    },
+    {
+        "code": "NIO",
+        "numeric": 558,
+        "exponent": 2,
+        "name": "Cordoba Oro",
+        "symbol": null
+    },
+    {
+        "code": "NOK",
+        "numeric": 578,
+        "exponent": 2,
+        "name": "Norwegian Krone",
+        "symbol": null
+    },
+    {
+        "code": "NPR",
+        "numeric": 524,
+        "exponent": 2,
+        "name": "Nepalese Rupee",
+        "symbol": null
+    },
+    {
+        "code": "NZD",
+        "numeric": 554,
+        "exponent": 2,
+        "name": "New Zealand Dollar",
+        "symbol": "NZ$"
+    },
+    {
+        "code": "OMR",
+        "numeric": 512,
+        "exponent": 3,
+        "name": "Rial Omani",
+        "symbol": null
+    },
+    {
+        "code": "PAB",
+        "numeric": 590,
+        "exponent": 2,
+        "name": "Balboa",
+        "symbol": null
+    },
+    {
+        "code": "PEN",
+        "numeric": 604,
+        "exponent": 2,
+        "name": "Sol",
+        "symbol": null
+    },
+    {
+        "code": "PGK",
+        "numeric": 598,
+        "exponent": 2,
+        "name": "Kina",
+        "symbol": null
+    },
+    {
+        "code": "PHP",
+        "numeric": 608,
+        "exponent": 2,
+        "name": "Philippine Peso",
+        "symbol": "₱"
+    },
+    {
+        "code": "PKR",
+        "numeric": 586,
+        "exponent": 2,
+        "name": "Pakistan Rupee",
+        "symbol": null
+    },
+    {
+        "code": "PLN",
+        "numeric": 985,
+        "exponent": 2,
+        "name": "Zloty",
+        "symbol": null
+    },
+    {
+        "code": "PYG",
+        "numeric": 600,
+        "exponent": 0,
+        "name": "Guarani",
+        "symbol": null
+    },
+    {
+        "code": "QAR",
+        "numeric": 634,
+        "exponent": 2,
+        "name": "Qatari Rial",
+        "symbol": null
+    },
+    {
+        "code": "RON",
+        "numeric": 946,
+        "exponent": 2,
+        "name": "Romanian Leu",
+        "symbol": null
+    },
+    {
+        "code": "RSD",
+        "numeric": 941,
+        "exponent": 2,
+        "name": "Serbian Dinar",
+        "symbol": null
+    },
+    {
+        "code": "RUB",
+        "numeric": 643,
+        "exponent": 2,
+        "name": "Russian Ruble",
+        "symbol": null
+    },
+    {
+        "code": "RWF",
+        "numeric": 646,
+        "exponent": 0,
+        "name": "Rwanda Franc",
+        "symbol": null
+    },
+    {
+        "code": "SAR",
+        "numeric": 682,
+        "exponent": 2,
+        "name": "Saudi Riyal",
+        "symbol": null
+    },
+    {
+        "code": "SBD",
+        "numeric": 90,
+        "exponent": 2,
+        "name": "Solomon Islands Dollar",
+        "symbol": null
+    },
+    {
+        "code": "SCR",
+        "numeric": 690,
+        "exponent": 2,
+        "name": "Seychelles Rupee",
+        "symbol": null
+    },
+    {
+        "code": "SDG",
+        "numeric": 938,
+        "exponent": 2,
+        "name": "Sudanese Pound",
+        "symbol": null
+    },
+    {
+        "code": "SEK",
+        "numeric": 752,
+        "exponent": 2,
+        "name": "Swedish Krona",
+        "symbol": null
+    },
+    {
+        "code": "SGD",
+        "numeric": 702,
+        "exponent": 2,
+        "name": "Singapore Dollar",
+        "symbol": null
+    },
+    {
+        "code": "SHP",
+        "numeric": 654,
+        "exponent": 2,
+        "name": "Saint Helena Pound",
+        "symbol": null
+    },
+    {
+        "code": "SLE",
+        "numeric": 925,
+        "exponent": 2,
+        "name": "Leone",
+        "symbol": null
+    },
+    {
+        "code": "SOS",
+        "numeric": 706,
+        "exponent": 2,
+        "name": "Somali Shilling",
+        "symbol": null
+    },
+    {
+        "code": "SRD",
+        "numeric": 968,
+        "exponent": 2,
+        "name": "Surinam Dollar",
+        "symbol": null
+    },
+    {
+        "code": "SSP",
+        "numeric": 728,
+        "exponent": 2,
+        "name": "South Sudanese Pound",
+        "symbol": null
+    },
+    {
+        "code": "STN",
+        "numeric": 930,
+        "exponent": 2,
+        "name": "Dobra",
+        "symbol": null
+    },
+    {
+        "code": "SVC",
+        "numeric": 222,
+        "exponent": 2,
+        "name": "El Salvador Colon",
+        "symbol": null
+    },
+    {
+        "code": "SYP",
+        "numeric": 760,
+        "exponent": 2,
+        "name": "Syrian Pound",
+        "symbol": null
+    },
+    {
+        "code": "SZL",
+        "numeric": 748,
+        "exponent": 2,
+        "name": "Lilangeni",
+        "symbol": null
+    },
+    {
+        "code": "THB",
+        "numeric": 764,
+        "exponent": 2,
+        "name": "Baht",
+        "symbol": null
+    },
+    {
+        "code": "TJS",
+        "numeric": 972,
+        "exponent": 2,
+        "name": "Somoni",
+        "symbol": null
+    },
+    {
+        "code": "TMT",
+        "numeric": 934,
+        "exponent": 2,
+        "name": "Turkmenistan New Manat",
+        "symbol": null
+    },
+    {
+        "code": "TND",
+        "numeric": 788,
+        "exponent": 3,
+        "name": "Tunisian Dinar",
+        "symbol": null
+    },
+    {
+        "code": "TOP",
+        "numeric": 776,
+        "exponent": 2,
+        "name": "Pa’anga",
+        "symbol": null
+    },
+    {
+        "code": "TRY",
+        "numeric": 949,
+        "exponent": 2,
+        "name": "Turkish Lira",
+        "symbol": null
+    },
+    {
+        "code": "TTD",
+        "numeric": 780,
+        "exponent": 2,
+        "name": "Trinidad and Tobago Dollar",
+        "symbol": null
+    },
+    {
+        "code": "TWD",
+        "numeric": 901,
+        "exponent": 2,
+        "name": "New Taiwan Dollar",
+        "symbol": "NT$"
+    },
+    {
+        "code": "TZS",
+        "numeric": 834,
+        "exponent": 2,
+        "name": "Tanzanian Shilling",
+        "symbol": null
+    },
+    {
+        "code": "UAH",
+        "numeric": 980,
+        "exponent": 2,
+        "name": "Hryvnia",
+        "symbol": null
+    },
+    {
+        "code": "UGX",
+        "numeric": 800,
+        "exponent": 0,
+        "name": "Uganda Shilling",
+        "symbol": null
+    },
+    {
+        "code": "USD",
+        "numeric": 840,
+        "exponent": 2,
+        "name": "US Dollar",
+        "symbol": "$"
+    },
+    {
+        "code": "USN",
+        "numeric": 997,
+        "exponent": 2,
+        "name": "US Dollar (Next day)",
+        "symbol": null
+    },
+    {
+        "code": "UYI",
+        "numeric": 940,
+        "exponent": 0,
+        "name": "Uruguay Peso en Unidades Indexadas (UI)",
+        "symbol": null
+    },
+    {
+        "code": "UYU",
+        "numeric": 858,
+        "exponent": 2,
+        "name": "Peso Uruguayo",
+        "symbol": null
+    },
+    {
+        "code": "UYW",
+        "numeric": 927,
+        "exponent": 4,
+        "name": "Unidad Previsional",
+        "symbol": null
+    },
+    {
+        "code": "UZS",
+        "numeric": 860,
+        "exponent": 2,
+        "name": "Uzbekistan Sum",
+        "symbol": null
+    },
+    {
+        "code": "VED",
+        "numeric": 926,
+        "exponent": 2,
+        "name": "Bolívar Soberano",
+        "symbol": null
+    },
+    {
+        "code": "VES",
+        "numeric": 928,
+        "exponent": 2,
+        "name": "Bolívar Soberano",
+        "symbol": null
+    },
+    {
+        "code": "VND",
+        "numeric": 704,
+        "exponent": 0,
+        "name": "Dong",
+        "symbol": "₫"
+    },
+    {
+        "code": "VUV",
+        "numeric": 548,
+        "exponent": 0,
+        "name": "Vatu",
+        "symbol": null
+    },
+    {
+        "code": "WST",
+        "numeric": 882,
+        "exponent": 2,
+        "name": "Tala",
+        "symbol": null
+    },
+    {
+        "code": "XAD",
+        "numeric": 396,
+        "exponent": 2,
+        "name": "Arab Accounting Dinar",
+        "symbol": null
+    },
+    {
+        "code": "XAF",
+        "numeric": 950,
+        "exponent": 0,
+        "name": "CFA Franc BEAC",
+        "symbol": "FCFA"
+    },
+    {
+        "code": "XCD",
+        "numeric": 951,
+        "exponent": 2,
+        "name": "East Caribbean Dollar",
+        "symbol": "EC$"
+    },
+    {
+        "code": "XCG",
+        "numeric": 532,
+        "exponent": 2,
+        "name": "Caribbean Guilder",
+        "symbol": "Cg."
+    },
+    {
+        "code": "XOF",
+        "numeric": 952,
+        "exponent": 0,
+        "name": "CFA Franc BCEAO",
+        "symbol": "F CFA"
+    },
+    {
+        "code": "XPF",
+        "numeric": 953,
+        "exponent": 0,
+        "name": "CFP Franc",
+        "symbol": "CFPF"
+    },
+    {
+        "code": "YER",
+        "numeric": 886,
+        "exponent": 2,
+        "name": "Yemeni Rial",
+        "symbol": null
+    },
+    {
+        "code": "ZAR",
+        "numeric": 710,
+        "exponent": 2,
+        "name": "Rand",
+        "symbol": null
+    },
+    {
+        "code": "ZMW",
+        "numeric": 967,
+        "exponent": 2,
+        "name": "Zambian Kwacha",
+        "symbol": null
+    },
+    {
+        "code": "ZWG",
+        "numeric": 924,
+        "exponent": 2,
+        "name": "Zimbabwe Gold",
+        "symbol": null
+    }
+]

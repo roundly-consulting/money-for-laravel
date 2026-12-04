@@ -1,0 +1,205 @@
+{
+    "stacks": [
+        {
+            "scenario": "sequential",
+            "subtotal": "10000",
+            "subtotal_discount": "2519",
+            "shipping": "0",
+            "shipping_discount": "0",
+            "total": "7481",
+            "applied": [
+                [
+                    "subtotal",
+                    "500"
+                ],
+                [
+                    "subtotal",
+                    "950"
+                ],
+                [
+                    "subtotal",
+                    "1069"
+                ]
+            ]
+        },
+        {
+            "scenario": "additive",
+            "subtotal": "9999",
+            "subtotal_discount": "3000",
+            "shipping": "0",
+            "shipping_discount": "0",
+            "total": "6999",
+            "applied": [
+                [
+                    "subtotal",
+                    "1000"
+                ],
+                [
+                    "subtotal",
+                    "2000"
+                ]
+            ]
+        },
+        {
+            "scenario": "best_of",
+            "subtotal": "10000",
+            "subtotal_discount": "1500",
+            "shipping": "990",
+            "shipping_discount": "0",
+            "total": "9490",
+            "applied": [
+                [
+                    "subtotal",
+                    "1500"
+                ]
+            ]
+        },
+        {
+            "scenario": "exclusive_wins",
+            "subtotal": "10000",
+            "subtotal_discount": "3000",
+            "shipping": "0",
+            "shipping_discount": "0",
+            "total": "7000",
+            "applied": [
+                [
+                    "subtotal",
+                    "3000"
+                ]
+            ]
+        },
+        {
+            "scenario": "exclusive_loses",
+            "subtotal": "10000",
+            "subtotal_discount": "4000",
+            "shipping": "0",
+            "shipping_discount": "0",
+            "total": "6000",
+            "applied": [
+                [
+                    "subtotal",
+                    "2000"
+                ],
+                [
+                    "subtotal",
+                    "2000"
+                ]
+            ]
+        },
+        {
+            "scenario": "capped_stack",
+            "subtotal": "10000",
+            "subtotal_discount": "5000",
+            "shipping": "1000",
+            "shipping_discount": "0",
+            "total": "6000",
+            "applied": [
+                [
+                    "subtotal",
+                    "5000"
+                ]
+            ]
+        },
+        {
+            "scenario": "clamped",
+            "subtotal": "10000",
+            "subtotal_discount": "10000",
+            "shipping": "0",
+            "shipping_discount": "0",
+            "total": "0",
+            "applied": [
+                [
+                    "subtotal",
+                    "8000"
+                ],
+                [
+                    "subtotal",
+                    "2000"
+                ]
+            ]
+        },
+        {
+            "scenario": "shipping_dropped",
+            "subtotal": "1000",
+            "subtotal_discount": "333",
+            "shipping": "0",
+            "shipping_discount": "0",
+            "total": "667",
+            "applied": [
+                [
+                    "subtotal",
+                    "333"
+                ]
+            ]
+        },
+        {
+            "scenario": "zero_base",
+            "subtotal": "0",
+            "subtotal_discount": "0",
+            "shipping": "0",
+            "shipping_discount": "0",
+            "total": "0",
+            "applied": []
+        }
+    ],
+    "allocations": [
+        {
+            "discount": "1000",
+            "lines": [
+                "3000",
+                "5000",
+                "2000"
+            ],
+            "value": [
+                "300",
+                "500",
+                "200"
+            ]
+        },
+        {
+            "discount": "1",
+            "lines": [
+                "1",
+                "1",
+                "1"
+            ],
+            "value": [
+                "1",
+                "0",
+                "0"
+            ]
+        },
+        {
+            "discount": "999",
+            "lines": [
+                "333",
+                "333",
+                "333"
+            ],
+            "value": [
+                "333",
+                "333",
+                "333"
+            ]
+        },
+        {
+            "discount": "0",
+            "lines": [
+                "0",
+                "0"
+            ],
+            "value": [
+                "0",
+                "0"
+            ]
+        },
+        {
+            "discount": "10",
+            "lines": [
+                "0",
+                "0"
+            ],
+            "error": "InvalidDiscount"
+        }
+    ]
+}

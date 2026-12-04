@@ -1,0 +1,57 @@
+[
+    {
+        "minor": "1050",
+        "currency": "EUR",
+        "resource": {
+            "minor": "1050",
+            "decimal": "10.50",
+            "currency": "EUR",
+            "exponent": 2,
+            "formatted": "€10.50"
+        }
+    },
+    {
+        "minor": "-123456",
+        "currency": "USD",
+        "resource": {
+            "minor": "-123456",
+            "decimal": "-1234.56",
+            "currency": "USD",
+            "exponent": 2,
+            "formatted": "-$1,234.56"
+        }
+    },
+    {
+        "minor": "1234",
+        "currency": "JPY",
+        "resource": {
+            "minor": "1234",
+            "decimal": "1234",
+            "currency": "JPY",
+            "exponent": 0,
+            "formatted": "¥1,234"
+        }
+    },
+    {
+        "minor": "0",
+        "currency": "BHD",
+        "resource": {
+            "minor": "0",
+            "decimal": "0.000",
+            "currency": "BHD",
+            "exponent": 3,
+            "formatted": "BHD 0.000"
+        }
+    },
+    {
+        "minor": "123456789012",
+        "currency": "CZK",
+        "resource": {
+            "minor": "123456789012",
+            "decimal": "1234567890.12",
+            "currency": "CZK",
+            "exponent": 2,
+            "formatted": "CZK 1,234,567,890.12"
+        }
+    }
+]

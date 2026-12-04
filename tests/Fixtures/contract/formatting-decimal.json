@@ -1,0 +1,1082 @@
+[
+    {
+        "currency": "EUR",
+        "minor": "0",
+        "options": "default",
+        "formatted": "0.00 EUR"
+    },
+    {
+        "currency": "EUR",
+        "minor": "0",
+        "options": "code",
+        "formatted": "0.00 EUR"
+    },
+    {
+        "currency": "EUR",
+        "minor": "0",
+        "options": "none",
+        "formatted": "0.00"
+    },
+    {
+        "currency": "EUR",
+        "minor": "0",
+        "options": "whole",
+        "formatted": "0 EUR"
+    },
+    {
+        "currency": "EUR",
+        "minor": "0",
+        "options": "no_grouping",
+        "formatted": "0.00 EUR"
+    },
+    {
+        "currency": "EUR",
+        "minor": "0",
+        "options": "digits_0",
+        "formatted": "0 EUR"
+    },
+    {
+        "currency": "EUR",
+        "minor": "-1",
+        "options": "default",
+        "formatted": "-0.01 EUR"
+    },
+    {
+        "currency": "EUR",
+        "minor": "-1",
+        "options": "code",
+        "formatted": "-0.01 EUR"
+    },
+    {
+        "currency": "EUR",
+        "minor": "-1",
+        "options": "none",
+        "formatted": "-0.01"
+    },
+    {
+        "currency": "EUR",
+        "minor": "-1",
+        "options": "whole",
+        "formatted": "-0.01 EUR"
+    },
+    {
+        "currency": "EUR",
+        "minor": "-1",
+        "options": "no_grouping",
+        "formatted": "-0.01 EUR"
+    },
+    {
+        "currency": "EUR",
+        "minor": "-1",
+        "options": "digits_0",
+        "formatted": "0 EUR"
+    },
+    {
+        "currency": "EUR",
+        "minor": "1050",
+        "options": "default",
+        "formatted": "10.50 EUR"
+    },
+    {
+        "currency": "EUR",
+        "minor": "1050",
+        "options": "code",
+        "formatted": "10.50 EUR"
+    },
+    {
+        "currency": "EUR",
+        "minor": "1050",
+        "options": "none",
+        "formatted": "10.50"
+    },
+    {
+        "currency": "EUR",
+        "minor": "1050",
+        "options": "whole",
+        "formatted": "10.50 EUR"
+    },
+    {
+        "currency": "EUR",
+        "minor": "1050",
+        "options": "no_grouping",
+        "formatted": "10.50 EUR"
+    },
+    {
+        "currency": "EUR",
+        "minor": "1050",
+        "options": "digits_0",
+        "formatted": "11 EUR"
+    },
+    {
+        "currency": "EUR",
+        "minor": "-123456750",
+        "options": "default",
+        "formatted": "-1,234,567.50 EUR"
+    },
+    {
+        "currency": "EUR",
+        "minor": "-123456750",
+        "options": "code",
+        "formatted": "-1,234,567.50 EUR"
+    },
+    {
+        "currency": "EUR",
+        "minor": "-123456750",
+        "options": "none",
+        "formatted": "-1,234,567.50"
+    },
+    {
+        "currency": "EUR",
+        "minor": "-123456750",
+        "options": "whole",
+        "formatted": "-1,234,567.50 EUR"
+    },
+    {
+        "currency": "EUR",
+        "minor": "-123456750",
+        "options": "no_grouping",
+        "formatted": "-1234567.50 EUR"
+    },
+    {
+        "currency": "EUR",
+        "minor": "-123456750",
+        "options": "digits_0",
+        "formatted": "-1,234,568 EUR"
+    },
+    {
+        "currency": "EUR",
+        "minor": "1234567890123456789",
+        "options": "default",
+        "formatted": "12,345,678,901,234,567.89 EUR"
+    },
+    {
+        "currency": "EUR",
+        "minor": "1234567890123456789",
+        "options": "code",
+        "formatted": "12,345,678,901,234,567.89 EUR"
+    },
+    {
+        "currency": "EUR",
+        "minor": "1234567890123456789",
+        "options": "none",
+        "formatted": "12,345,678,901,234,567.89"
+    },
+    {
+        "currency": "EUR",
+        "minor": "1234567890123456789",
+        "options": "whole",
+        "formatted": "12,345,678,901,234,567.89 EUR"
+    },
+    {
+        "currency": "EUR",
+        "minor": "1234567890123456789",
+        "options": "no_grouping",
+        "formatted": "12345678901234567.89 EUR"
+    },
+    {
+        "currency": "EUR",
+        "minor": "1234567890123456789",
+        "options": "digits_0",
+        "formatted": "12,345,678,901,234,568 EUR"
+    },
+    {
+        "currency": "USD",
+        "minor": "0",
+        "options": "default",
+        "formatted": "0.00 USD"
+    },
+    {
+        "currency": "USD",
+        "minor": "0",
+        "options": "code",
+        "formatted": "0.00 USD"
+    },
+    {
+        "currency": "USD",
+        "minor": "0",
+        "options": "none",
+        "formatted": "0.00"
+    },
+    {
+        "currency": "USD",
+        "minor": "0",
+        "options": "whole",
+        "formatted": "0 USD"
+    },
+    {
+        "currency": "USD",
+        "minor": "0",
+        "options": "no_grouping",
+        "formatted": "0.00 USD"
+    },
+    {
+        "currency": "USD",
+        "minor": "0",
+        "options": "digits_0",
+        "formatted": "0 USD"
+    },
+    {
+        "currency": "USD",
+        "minor": "-1",
+        "options": "default",
+        "formatted": "-0.01 USD"
+    },
+    {
+        "currency": "USD",
+        "minor": "-1",
+        "options": "code",
+        "formatted": "-0.01 USD"
+    },
+    {
+        "currency": "USD",
+        "minor": "-1",
+        "options": "none",
+        "formatted": "-0.01"
+    },
+    {
+        "currency": "USD",
+        "minor": "-1",
+        "options": "whole",
+        "formatted": "-0.01 USD"
+    },
+    {
+        "currency": "USD",
+        "minor": "-1",
+        "options": "no_grouping",
+        "formatted": "-0.01 USD"
+    },
+    {
+        "currency": "USD",
+        "minor": "-1",
+        "options": "digits_0",
+        "formatted": "0 USD"
+    },
+    {
+        "currency": "USD",
+        "minor": "1050",
+        "options": "default",
+        "formatted": "10.50 USD"
+    },
+    {
+        "currency": "USD",
+        "minor": "1050",
+        "options": "code",
+        "formatted": "10.50 USD"
+    },
+    {
+        "currency": "USD",
+        "minor": "1050",
+        "options": "none",
+        "formatted": "10.50"
+    },
+    {
+        "currency": "USD",
+        "minor": "1050",
+        "options": "whole",
+        "formatted": "10.50 USD"
+    },
+    {
+        "currency": "USD",
+        "minor": "1050",
+        "options": "no_grouping",
+        "formatted": "10.50 USD"
+    },
+    {
+        "currency": "USD",
+        "minor": "1050",
+        "options": "digits_0",
+        "formatted": "11 USD"
+    },
+    {
+        "currency": "USD",
+        "minor": "-123456750",
+        "options": "default",
+        "formatted": "-1,234,567.50 USD"
+    },
+    {
+        "currency": "USD",
+        "minor": "-123456750",
+        "options": "code",
+        "formatted": "-1,234,567.50 USD"
+    },
+    {
+        "currency": "USD",
+        "minor": "-123456750",
+        "options": "none",
+        "formatted": "-1,234,567.50"
+    },
+    {
+        "currency": "USD",
+        "minor": "-123456750",
+        "options": "whole",
+        "formatted": "-1,234,567.50 USD"
+    },
+    {
+        "currency": "USD",
+        "minor": "-123456750",
+        "options": "no_grouping",
+        "formatted": "-1234567.50 USD"
+    },
+    {
+        "currency": "USD",
+        "minor": "-123456750",
+        "options": "digits_0",
+        "formatted": "-1,234,568 USD"
+    },
+    {
+        "currency": "USD",
+        "minor": "1234567890123456789",
+        "options": "default",
+        "formatted": "12,345,678,901,234,567.89 USD"
+    },
+    {
+        "currency": "USD",
+        "minor": "1234567890123456789",
+        "options": "code",
+        "formatted": "12,345,678,901,234,567.89 USD"
+    },
+    {
+        "currency": "USD",
+        "minor": "1234567890123456789",
+        "options": "none",
+        "formatted": "12,345,678,901,234,567.89"
+    },
+    {
+        "currency": "USD",
+        "minor": "1234567890123456789",
+        "options": "whole",
+        "formatted": "12,345,678,901,234,567.89 USD"
+    },
+    {
+        "currency": "USD",
+        "minor": "1234567890123456789",
+        "options": "no_grouping",
+        "formatted": "12345678901234567.89 USD"
+    },
+    {
+        "currency": "USD",
+        "minor": "1234567890123456789",
+        "options": "digits_0",
+        "formatted": "12,345,678,901,234,568 USD"
+    },
+    {
+        "currency": "JPY",
+        "minor": "0",
+        "options": "default",
+        "formatted": "0 JPY"
+    },
+    {
+        "currency": "JPY",
+        "minor": "0",
+        "options": "code",
+        "formatted": "0 JPY"
+    },
+    {
+        "currency": "JPY",
+        "minor": "0",
+        "options": "none",
+        "formatted": "0"
+    },
+    {
+        "currency": "JPY",
+        "minor": "0",
+        "options": "whole",
+        "formatted": "0 JPY"
+    },
+    {
+        "currency": "JPY",
+        "minor": "0",
+        "options": "no_grouping",
+        "formatted": "0 JPY"
+    },
+    {
+        "currency": "JPY",
+        "minor": "0",
+        "options": "digits_0",
+        "formatted": "0 JPY"
+    },
+    {
+        "currency": "JPY",
+        "minor": "-1",
+        "options": "default",
+        "formatted": "-1 JPY"
+    },
+    {
+        "currency": "JPY",
+        "minor": "-1",
+        "options": "code",
+        "formatted": "-1 JPY"
+    },
+    {
+        "currency": "JPY",
+        "minor": "-1",
+        "options": "none",
+        "formatted": "-1"
+    },
+    {
+        "currency": "JPY",
+        "minor": "-1",
+        "options": "whole",
+        "formatted": "-1 JPY"
+    },
+    {
+        "currency": "JPY",
+        "minor": "-1",
+        "options": "no_grouping",
+        "formatted": "-1 JPY"
+    },
+    {
+        "currency": "JPY",
+        "minor": "-1",
+        "options": "digits_0",
+        "formatted": "-1 JPY"
+    },
+    {
+        "currency": "JPY",
+        "minor": "1050",
+        "options": "default",
+        "formatted": "1,050 JPY"
+    },
+    {
+        "currency": "JPY",
+        "minor": "1050",
+        "options": "code",
+        "formatted": "1,050 JPY"
+    },
+    {
+        "currency": "JPY",
+        "minor": "1050",
+        "options": "none",
+        "formatted": "1,050"
+    },
+    {
+        "currency": "JPY",
+        "minor": "1050",
+        "options": "whole",
+        "formatted": "1,050 JPY"
+    },
+    {
+        "currency": "JPY",
+        "minor": "1050",
+        "options": "no_grouping",
+        "formatted": "1050 JPY"
+    },
+    {
+        "currency": "JPY",
+        "minor": "1050",
+        "options": "digits_0",
+        "formatted": "1,050 JPY"
+    },
+    {
+        "currency": "JPY",
+        "minor": "-123456750",
+        "options": "default",
+        "formatted": "-123,456,750 JPY"
+    },
+    {
+        "currency": "JPY",
+        "minor": "-123456750",
+        "options": "code",
+        "formatted": "-123,456,750 JPY"
+    },
+    {
+        "currency": "JPY",
+        "minor": "-123456750",
+        "options": "none",
+        "formatted": "-123,456,750"
+    },
+    {
+        "currency": "JPY",
+        "minor": "-123456750",
+        "options": "whole",
+        "formatted": "-123,456,750 JPY"
+    },
+    {
+        "currency": "JPY",
+        "minor": "-123456750",
+        "options": "no_grouping",
+        "formatted": "-123456750 JPY"
+    },
+    {
+        "currency": "JPY",
+        "minor": "-123456750",
+        "options": "digits_0",
+        "formatted": "-123,456,750 JPY"
+    },
+    {
+        "currency": "JPY",
+        "minor": "1234567890123456789",
+        "options": "default",
+        "formatted": "1,234,567,890,123,456,789 JPY"
+    },
+    {
+        "currency": "JPY",
+        "minor": "1234567890123456789",
+        "options": "code",
+        "formatted": "1,234,567,890,123,456,789 JPY"
+    },
+    {
+        "currency": "JPY",
+        "minor": "1234567890123456789",
+        "options": "none",
+        "formatted": "1,234,567,890,123,456,789"
+    },
+    {
+        "currency": "JPY",
+        "minor": "1234567890123456789",
+        "options": "whole",
+        "formatted": "1,234,567,890,123,456,789 JPY"
+    },
+    {
+        "currency": "JPY",
+        "minor": "1234567890123456789",
+        "options": "no_grouping",
+        "formatted": "1234567890123456789 JPY"
+    },
+    {
+        "currency": "JPY",
+        "minor": "1234567890123456789",
+        "options": "digits_0",
+        "formatted": "1,234,567,890,123,456,789 JPY"
+    },
+    {
+        "currency": "BHD",
+        "minor": "0",
+        "options": "default",
+        "formatted": "0.000 BHD"
+    },
+    {
+        "currency": "BHD",
+        "minor": "0",
+        "options": "code",
+        "formatted": "0.000 BHD"
+    },
+    {
+        "currency": "BHD",
+        "minor": "0",
+        "options": "none",
+        "formatted": "0.000"
+    },
+    {
+        "currency": "BHD",
+        "minor": "0",
+        "options": "whole",
+        "formatted": "0 BHD"
+    },
+    {
+        "currency": "BHD",
+        "minor": "0",
+        "options": "no_grouping",
+        "formatted": "0.000 BHD"
+    },
+    {
+        "currency": "BHD",
+        "minor": "0",
+        "options": "digits_0",
+        "formatted": "0 BHD"
+    },
+    {
+        "currency": "BHD",
+        "minor": "-1",
+        "options": "default",
+        "formatted": "-0.001 BHD"
+    },
+    {
+        "currency": "BHD",
+        "minor": "-1",
+        "options": "code",
+        "formatted": "-0.001 BHD"
+    },
+    {
+        "currency": "BHD",
+        "minor": "-1",
+        "options": "none",
+        "formatted": "-0.001"
+    },
+    {
+        "currency": "BHD",
+        "minor": "-1",
+        "options": "whole",
+        "formatted": "-0.001 BHD"
+    },
+    {
+        "currency": "BHD",
+        "minor": "-1",
+        "options": "no_grouping",
+        "formatted": "-0.001 BHD"
+    },
+    {
+        "currency": "BHD",
+        "minor": "-1",
+        "options": "digits_0",
+        "formatted": "0 BHD"
+    },
+    {
+        "currency": "BHD",
+        "minor": "1050",
+        "options": "default",
+        "formatted": "1.050 BHD"
+    },
+    {
+        "currency": "BHD",
+        "minor": "1050",
+        "options": "code",
+        "formatted": "1.050 BHD"
+    },
+    {
+        "currency": "BHD",
+        "minor": "1050",
+        "options": "none",
+        "formatted": "1.050"
+    },
+    {
+        "currency": "BHD",
+        "minor": "1050",
+        "options": "whole",
+        "formatted": "1.050 BHD"
+    },
+    {
+        "currency": "BHD",
+        "minor": "1050",
+        "options": "no_grouping",
+        "formatted": "1.050 BHD"
+    },
+    {
+        "currency": "BHD",
+        "minor": "1050",
+        "options": "digits_0",
+        "formatted": "1 BHD"
+    },
+    {
+        "currency": "BHD",
+        "minor": "-123456750",
+        "options": "default",
+        "formatted": "-123,456.750 BHD"
+    },
+    {
+        "currency": "BHD",
+        "minor": "-123456750",
+        "options": "code",
+        "formatted": "-123,456.750 BHD"
+    },
+    {
+        "currency": "BHD",
+        "minor": "-123456750",
+        "options": "none",
+        "formatted": "-123,456.750"
+    },
+    {
+        "currency": "BHD",
+        "minor": "-123456750",
+        "options": "whole",
+        "formatted": "-123,456.750 BHD"
+    },
+    {
+        "currency": "BHD",
+        "minor": "-123456750",
+        "options": "no_grouping",
+        "formatted": "-123456.750 BHD"
+    },
+    {
+        "currency": "BHD",
+        "minor": "-123456750",
+        "options": "digits_0",
+        "formatted": "-123,457 BHD"
+    },
+    {
+        "currency": "BHD",
+        "minor": "1234567890123456789",
+        "options": "default",
+        "formatted": "1,234,567,890,123,456.789 BHD"
+    },
+    {
+        "currency": "BHD",
+        "minor": "1234567890123456789",
+        "options": "code",
+        "formatted": "1,234,567,890,123,456.789 BHD"
+    },
+    {
+        "currency": "BHD",
+        "minor": "1234567890123456789",
+        "options": "none",
+        "formatted": "1,234,567,890,123,456.789"
+    },
+    {
+        "currency": "BHD",
+        "minor": "1234567890123456789",
+        "options": "whole",
+        "formatted": "1,234,567,890,123,456.789 BHD"
+    },
+    {
+        "currency": "BHD",
+        "minor": "1234567890123456789",
+        "options": "no_grouping",
+        "formatted": "1234567890123456.789 BHD"
+    },
+    {
+        "currency": "BHD",
+        "minor": "1234567890123456789",
+        "options": "digits_0",
+        "formatted": "1,234,567,890,123,457 BHD"
+    },
+    {
+        "currency": "PTS",
+        "minor": "0",
+        "options": "default",
+        "formatted": "0 PTS"
+    },
+    {
+        "currency": "PTS",
+        "minor": "0",
+        "options": "code",
+        "formatted": "0 PTS"
+    },
+    {
+        "currency": "PTS",
+        "minor": "0",
+        "options": "none",
+        "formatted": "0"
+    },
+    {
+        "currency": "PTS",
+        "minor": "0",
+        "options": "whole",
+        "formatted": "0 PTS"
+    },
+    {
+        "currency": "PTS",
+        "minor": "0",
+        "options": "no_grouping",
+        "formatted": "0 PTS"
+    },
+    {
+        "currency": "PTS",
+        "minor": "0",
+        "options": "digits_0",
+        "formatted": "0 PTS"
+    },
+    {
+        "currency": "PTS",
+        "minor": "-1",
+        "options": "default",
+        "formatted": "-1 PTS"
+    },
+    {
+        "currency": "PTS",
+        "minor": "-1",
+        "options": "code",
+        "formatted": "-1 PTS"
+    },
+    {
+        "currency": "PTS",
+        "minor": "-1",
+        "options": "none",
+        "formatted": "-1"
+    },
+    {
+        "currency": "PTS",
+        "minor": "-1",
+        "options": "whole",
+        "formatted": "-1 PTS"
+    },
+    {
+        "currency": "PTS",
+        "minor": "-1",
+        "options": "no_grouping",
+        "formatted": "-1 PTS"
+    },
+    {
+        "currency": "PTS",
+        "minor": "-1",
+        "options": "digits_0",
+        "formatted": "-1 PTS"
+    },
+    {
+        "currency": "PTS",
+        "minor": "1050",
+        "options": "default",
+        "formatted": "1,050 PTS"
+    },
+    {
+        "currency": "PTS",
+        "minor": "1050",
+        "options": "code",
+        "formatted": "1,050 PTS"
+    },
+    {
+        "currency": "PTS",
+        "minor": "1050",
+        "options": "none",
+        "formatted": "1,050"
+    },
+    {
+        "currency": "PTS",
+        "minor": "1050",
+        "options": "whole",
+        "formatted": "1,050 PTS"
+    },
+    {
+        "currency": "PTS",
+        "minor": "1050",
+        "options": "no_grouping",
+        "formatted": "1050 PTS"
+    },
+    {
+        "currency": "PTS",
+        "minor": "1050",
+        "options": "digits_0",
+        "formatted": "1,050 PTS"
+    },
+    {
+        "currency": "PTS",
+        "minor": "-123456750",
+        "options": "default",
+        "formatted": "-123,456,750 PTS"
+    },
+    {
+        "currency": "PTS",
+        "minor": "-123456750",
+        "options": "code",
+        "formatted": "-123,456,750 PTS"
+    },
+    {
+        "currency": "PTS",
+        "minor": "-123456750",
+        "options": "none",
+        "formatted": "-123,456,750"
+    },
+    {
+        "currency": "PTS",
+        "minor": "-123456750",
+        "options": "whole",
+        "formatted": "-123,456,750 PTS"
+    },
+    {
+        "currency": "PTS",
+        "minor": "-123456750",
+        "options": "no_grouping",
+        "formatted": "-123456750 PTS"
+    },
+    {
+        "currency": "PTS",
+        "minor": "-123456750",
+        "options": "digits_0",
+        "formatted": "-123,456,750 PTS"
+    },
+    {
+        "currency": "PTS",
+        "minor": "1234567890123456789",
+        "options": "default",
+        "formatted": "1,234,567,890,123,456,789 PTS"
+    },
+    {
+        "currency": "PTS",
+        "minor": "1234567890123456789",
+        "options": "code",
+        "formatted": "1,234,567,890,123,456,789 PTS"
+    },
+    {
+        "currency": "PTS",
+        "minor": "1234567890123456789",
+        "options": "none",
+        "formatted": "1,234,567,890,123,456,789"
+    },
+    {
+        "currency": "PTS",
+        "minor": "1234567890123456789",
+        "options": "whole",
+        "formatted": "1,234,567,890,123,456,789 PTS"
+    },
+    {
+        "currency": "PTS",
+        "minor": "1234567890123456789",
+        "options": "no_grouping",
+        "formatted": "1234567890123456789 PTS"
+    },
+    {
+        "currency": "PTS",
+        "minor": "1234567890123456789",
+        "options": "digits_0",
+        "formatted": "1,234,567,890,123,456,789 PTS"
+    },
+    {
+        "currency": "BTC",
+        "minor": "0",
+        "options": "default",
+        "formatted": "0.00000000 BTC"
+    },
+    {
+        "currency": "BTC",
+        "minor": "0",
+        "options": "code",
+        "formatted": "0.00000000 BTC"
+    },
+    {
+        "currency": "BTC",
+        "minor": "0",
+        "options": "none",
+        "formatted": "0.00000000"
+    },
+    {
+        "currency": "BTC",
+        "minor": "0",
+        "options": "whole",
+        "formatted": "0 BTC"
+    },
+    {
+        "currency": "BTC",
+        "minor": "0",
+        "options": "no_grouping",
+        "formatted": "0.00000000 BTC"
+    },
+    {
+        "currency": "BTC",
+        "minor": "0",
+        "options": "digits_0",
+        "formatted": "0 BTC"
+    },
+    {
+        "currency": "BTC",
+        "minor": "-1",
+        "options": "default",
+        "formatted": "-0.00000001 BTC"
+    },
+    {
+        "currency": "BTC",
+        "minor": "-1",
+        "options": "code",
+        "formatted": "-0.00000001 BTC"
+    },
+    {
+        "currency": "BTC",
+        "minor": "-1",
+        "options": "none",
+        "formatted": "-0.00000001"
+    },
+    {
+        "currency": "BTC",
+        "minor": "-1",
+        "options": "whole",
+        "formatted": "-0.00000001 BTC"
+    },
+    {
+        "currency": "BTC",
+        "minor": "-1",
+        "options": "no_grouping",
+        "formatted": "-0.00000001 BTC"
+    },
+    {
+        "currency": "BTC",
+        "minor": "-1",
+        "options": "digits_0",
+        "formatted": "0 BTC"
+    },
+    {
+        "currency": "BTC",
+        "minor": "1050",
+        "options": "default",
+        "formatted": "0.00001050 BTC"
+    },
+    {
+        "currency": "BTC",
+        "minor": "1050",
+        "options": "code",
+        "formatted": "0.00001050 BTC"
+    },
+    {
+        "currency": "BTC",
+        "minor": "1050",
+        "options": "none",
+        "formatted": "0.00001050"
+    },
+    {
+        "currency": "BTC",
+        "minor": "1050",
+        "options": "whole",
+        "formatted": "0.00001050 BTC"
+    },
+    {
+        "currency": "BTC",
+        "minor": "1050",
+        "options": "no_grouping",
+        "formatted": "0.00001050 BTC"
+    },
+    {
+        "currency": "BTC",
+        "minor": "1050",
+        "options": "digits_0",
+        "formatted": "0 BTC"
+    },
+    {
+        "currency": "BTC",
+        "minor": "-123456750",
+        "options": "default",
+        "formatted": "-1.23456750 BTC"
+    },
+    {
+        "currency": "BTC",
+        "minor": "-123456750",
+        "options": "code",
+        "formatted": "-1.23456750 BTC"
+    },
+    {
+        "currency": "BTC",
+        "minor": "-123456750",
+        "options": "none",
+        "formatted": "-1.23456750"
+    },
+    {
+        "currency": "BTC",
+        "minor": "-123456750",
+        "options": "whole",
+        "formatted": "-1.23456750 BTC"
+    },
+    {
+        "currency": "BTC",
+        "minor": "-123456750",
+        "options": "no_grouping",
+        "formatted": "-1.23456750 BTC"
+    },
+    {
+        "currency": "BTC",
+        "minor": "-123456750",
+        "options": "digits_0",
+        "formatted": "-1 BTC"
+    },
+    {
+        "currency": "BTC",
+        "minor": "1234567890123456789",
+        "options": "default",
+        "formatted": "12,345,678,901.23456789 BTC"
+    },
+    {
+        "currency": "BTC",
+        "minor": "1234567890123456789",
+        "options": "code",
+        "formatted": "12,345,678,901.23456789 BTC"
+    },
+    {
+        "currency": "BTC",
+        "minor": "1234567890123456789",
+        "options": "none",
+        "formatted": "12,345,678,901.23456789"
+    },
+    {
+        "currency": "BTC",
+        "minor": "1234567890123456789",
+        "options": "whole",
+        "formatted": "12,345,678,901.23456789 BTC"
+    },
+    {
+        "currency": "BTC",
+        "minor": "1234567890123456789",
+        "options": "no_grouping",
+        "formatted": "12345678901.23456789 BTC"
+    },
+    {
+        "currency": "BTC",
+        "minor": "1234567890123456789",
+        "options": "digits_0",
+        "formatted": "12,345,678,901 BTC"
+    }
+]
