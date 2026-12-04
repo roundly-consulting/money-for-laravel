@@ -3,6 +3,7 @@
 declare(strict_types=1);
 
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Schema;
 use RoundlyConsulting\Money\Currencies\IsoCurrencyData;
 use RoundlyConsulting\Money\Currency;
 use RoundlyConsulting\Money\Discounts\Discount;
@@ -57,7 +58,9 @@ function assertContract(string $name, array $data, bool $icu = false): void
     // ICU-backed fixtures are generated on one ICU release; another release may swap NBSP
     // for NNBSP or add bidi marks, so there they compare whitespace-normalised.
     if ($icu && contractIcuVersion() !== INTL_ICU_VERSION) {
-        expect(ws($committed))->toBe(ws($json), "contract fixture {$name}.json drifted");
+        $comparable = static fn (string $json): string => (string) preg_replace('/^    "icu": "[^"]*",\n/m', '', ws($json));
+
+        expect($comparable($committed))->toBe($comparable($json), "contract fixture {$name}.json drifted");
 
         return;
     }
@@ -167,13 +170,17 @@ it('pins the money JSON shape', function (): void {
 });
 
 it('pins the money resource', function (): void {
+    if (! extension_loaded('intl')) {
+        $this->markTestSkipped('ext-intl is not loaded: the resource formats with the fallback formatter.');
+    }
+
     app()->setLocale('en');
 
     assertContract('money-resource', array_map(static fn (array $case): array => [
         'minor' => $case[0],
         'currency' => $case[1],
         'resource' => (new MoneyResource(Money::ofMinor($case[0], $case[1])))->toArray(request()),
-    ], [['1050', 'EUR'], ['-123456', 'USD'], ['1234', 'JPY'], ['0', 'BHD'], ['123456789012', 'CZK']]));
+    ], [['1050', 'EUR'], ['-123456', 'USD'], ['1234', 'JPY'], ['0', 'BHD'], ['123456789012', 'CZK']]), icu: true);
 });
 
 it('pins the arithmetic and rounding reference', function (): void {
@@ -597,31 +604,37 @@ it('pins the localized parser for the shipped locales', function (): void {
 });
 
 it('pins the rates table schema on sqlite', function (): void {
-    $table = 'money_exchange_rates';
-
-    $columns = array_map(static fn (object $column): array => [
-        'name' => $column->name,
-        'type' => strtolower((string) $column->type),
-        'nullable' => (int) $column->notnull === 0,
-        'default' => $column->dflt_value,
-        'primary' => (int) $column->pk === 1,
-    ], DB::select("pragma table_info('{$table}')"));
-
-    $indexes = [];
-
-    foreach (DB::select("pragma index_list('{$table}')") as $index) {
-        if (str_starts_with((string) $index->name, 'sqlite_autoindex')) {
-            continue;
-        }
-
-        $indexes[] = [
-            'name' => $index->name,
-            'unique' => (int) $index->unique === 1,
-            'columns' => array_map(static fn (object $column): string => $column->name, DB::select("pragma index_info('{$index->name}')")),
-        ];
+    if (DB::connection()->getDriverName() !== 'sqlite') {
+        $this->markTestSkipped('The schema contract is the SQLite one.');
     }
 
+    $table = 'money_exchange_rates';
+
+    $indexes = array_map(static fn (array $index): array => [
+        'name' => $index['name'],
+        'columns' => $index['columns'],
+        'unique' => (bool) $index['unique'],
+        'primary' => (bool) $index['primary'],
+    ], Schema::getIndexes($table));
     usort($indexes, static fn (array $a, array $b): int => strcmp($a['name'], $b['name']));
 
-    assertContract('schema.sqlite', ['tables' => [$table => ['columns' => $columns, 'indexes' => $indexes]]]);
+    $foreignKeys = array_map(static fn (array $key): array => [
+        'columns' => $key['columns'],
+        'foreign_table' => $key['foreign_table'],
+        'foreign_columns' => $key['foreign_columns'],
+        'on_update' => strtolower((string) $key['on_update']),
+        'on_delete' => strtolower((string) $key['on_delete']),
+    ], Schema::getForeignKeys($table));
+
+    assertContract('schema.sqlite', [$table => [
+        'columns' => array_map(static fn (array $column): array => [
+            'name' => $column['name'],
+            'type' => strtolower((string) $column['type']),
+            'nullable' => (bool) $column['nullable'],
+            'default' => $column['default'],
+            'auto_increment' => (bool) $column['auto_increment'],
+        ], Schema::getColumns($table)),
+        'indexes' => $indexes,
+        'foreign_keys' => $foreignKeys,
+    ]]);
 });

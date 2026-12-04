@@ -17,11 +17,12 @@ beforeEach(function (): void {
 });
 
 it('formats per locale', function (string $locale, string $expected): void {
-    expect(ws((new IntlMoneyFormatter)->format(Money::ofMinor(-123456750, 'EUR'), $locale)))->toBe($expected);
+    // ICU 78 writes de_CH grouping as an apostrophe, earlier releases as U+2019.
+    expect(strtr(ws((new IntlMoneyFormatter)->format(Money::ofMinor(-123456750, 'EUR'), $locale)), ['’' => "'"]))->toBe($expected);
 })->with([
     ['en_US', '-€1,234,567.50'],
     ['sk', '-1 234 567,50 €'],
-    ['de_CH', 'EUR-1’234’567.50'],
+    ['de_CH', "EUR-1'234'567.50"],
     ['ja_JP', '-€1,234,567.50'],
     ['ar_MA', '-1.234.567,50 €'],
     ['hi_IN', '-€12,34,567.50'],
