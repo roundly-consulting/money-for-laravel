@@ -6,6 +6,11 @@ All notable changes to `money-for-laravel` are documented in this file. The form
 
 ## Unreleased
 
+### Fixed
+
+- Storing rates is one transaction: a later chunk failing keeps none of the earlier ones, so the
+  rates cache never serves rows the table no longer agrees with.
+
 ## 2.0.0 - 2026-11-07
 
 ### Changed

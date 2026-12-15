@@ -82,19 +82,25 @@ final readonly class StoreExchangeRatesAction
 
         $now = CarbonImmutable::now()->toDateTimeString();
 
-        foreach (array_chunk(array_values($rows), self::CHUNK) as $chunk) {
-            $query = CurrencyRateModel::query();
+        $connection = CurrencyRateModel::query()->getModel()->getConnection();
 
-            $query->upsert(
-                array_map(static fn (array $row): array => [...$row, 'created_at' => $now, 'updated_at' => $now], $chunk),
-                ['base_currency', 'quote_currency', 'effective_date'],
-                $this->assignments($query),
-            );
-        }
+        // One transaction: a later chunk failing keeps none of the earlier ones, so no cached
+        // lookup outlives rows the table no longer agrees with.
+        $connection->transaction(function () use ($rows, $now, $connection): void {
+            foreach (array_chunk(array_values($rows), self::CHUNK) as $chunk) {
+                $query = CurrencyRateModel::query();
 
-        if ($rows !== []) {
-            RateCacheGeneration::configured($this->caches)?->bumpAfterWrite(CurrencyRateModel::query()->getModel()->getConnection());
-        }
+                $query->upsert(
+                    array_map(static fn (array $row): array => [...$row, 'created_at' => $now, 'updated_at' => $now], $chunk),
+                    ['base_currency', 'quote_currency', 'effective_date'],
+                    $this->assignments($query),
+                );
+            }
+
+            if ($rows !== []) {
+                RateCacheGeneration::configured($this->caches)?->bumpAfterWrite($connection);
+            }
+        });
 
         return new RefreshResult($source ?? 'manual', count($rows), $skippedManual, 0, $latest);
     }

@@ -3,6 +3,7 @@
 declare(strict_types=1);
 
 use Carbon\CarbonImmutable;
+use Illuminate\Database\QueryException;
 use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Http;
@@ -116,4 +117,22 @@ it('starts a generation once and replaces it on every bump', function (): void {
 
     expect($generation->current())->not->toBe($first)
         ->and($generation->current())->toMatch('/\A[0-9A-Za-z]{16}\z/');
+});
+
+it('writes nothing when a later chunk fails', function (): void {
+    if (DB::connection()->getDriverName() !== 'sqlite') {
+        $this->markTestSkipped('The failing chunk uses a SQLite trigger.');
+    }
+
+    $table = (new CurrencyRate)->getTable();
+    DB::unprepared("create trigger refuse_gbp before insert on {$table} when new.quote_currency = 'GBP' begin select raise(abort, 'refused'); end");
+
+    $rates = [];
+    for ($day = 0; $day < 500; $day++) {
+        $rates[] = ExchangeRate::fromDecimal('EUR', 'USD', '1.1', CarbonImmutable::parse('2020-01-01')->addDays($day), 'ecb');
+    }
+    $rates[] = ExchangeRate::fromDecimal('EUR', 'GBP', '0.8', CarbonImmutable::parse('2026-09-24'), 'ecb');
+
+    expect(fn () => app(StoreExchangeRatesAction::class)->execute($rates))->toThrow(QueryException::class)
+        ->and(CurrencyRate::query()->count())->toBe(0);
 });
