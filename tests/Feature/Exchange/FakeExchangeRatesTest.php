@@ -263,3 +263,17 @@ it('keeps an explicit pivot, null included, over the configured one', function (
 
     expect((string) Money::ofMinor(1000, 'USD')->convertTo('CZK'))->toBe('227.27 CZK');
 });
+
+it('keeps the last rate per pair and day, as the real store does', function (): void {
+    $fake = Exchange::fake();
+    $date = CarbonImmutable::parse('2026-09-24');
+
+    $stored = Exchange::rates()->store(
+        ExchangeRate::fromDecimal('EUR', 'USD', '1.1', $date, 'ecb'),
+        ExchangeRate::fromDecimal('EUR', 'USD', '1.2', $date, 'ecb'),
+    );
+
+    expect($stored->stored)->toBe(1)
+        ->and(fn () => $fake->rates()->assertStored('EUR', 'USD', '1.1'))->toThrow(AssertionFailedError::class);
+    $fake->rates()->assertStored('EUR', 'USD', '1.2');
+});

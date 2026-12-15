@@ -10,6 +10,8 @@ All notable changes to `money-for-laravel` are documented in this file. The form
 
 - Storing rates is one transaction: a later chunk failing keeps none of the earlier ones, so the
   rates cache never serves rows the table no longer agrees with.
+- The fake rate store keeps one rate per pair and day, the last one winning, as the real store
+  does: `stored` counts the rows and `assertStored` no longer matches an overwritten rate.
 
 ## 2.0.0 - 2026-11-07
 

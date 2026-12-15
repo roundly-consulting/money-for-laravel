@@ -31,7 +31,7 @@ final class FakeRateStore extends RateStore
     /** @var list<RefreshExchangeRatesData> */
     private array $queued = [];
 
-    /** @var list<ExchangeRate> */
+    /** @var array<string, ExchangeRate> */
     private array $stored = [];
 
     /** @var list<PruneExchangeRatesData> */
@@ -65,13 +65,18 @@ final class FakeRateStore extends RateStore
         }
 
         $latest = null;
+        $written = [];
 
+        // One row per pair and day, the last one winning, as the real store's upsert keeps it.
         foreach ($rates as $rate) {
-            $this->stored[] = $rate;
+            $key = $rate->from->code.'|'.$rate->to->code.'|'.$rate->date->format('Y-m-d');
+            unset($this->stored[$key]);
+            $this->stored[$key] = $rate;
+            $written[$key] = true;
             $latest = $latest === null || $rate->date->greaterThan($latest) ? $rate->date : $latest;
         }
 
-        return new RefreshResult($rates === [] ? 'manual' : $rates[0]->source, count($rates), 0, 0, $latest);
+        return new RefreshResult($rates === [] ? 'manual' : $rates[0]->source, count($written), 0, 0, $latest);
     }
 
     public function prune(CarbonInterface $before, bool $includeManual = false, bool $pretend = false): int
